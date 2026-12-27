@@ -18,14 +18,14 @@
    <text>
       <front>
          <titlePage facs="0_titlepage.png">
-            <titlePart>
+            <titlePart type='main'>
                <lb/>RAIN
                <lb/> FALL
                <lb/> OUT OF
                <lb/> CLEAR
                <lb/> SKY</titlePart>
-            <titlePart>a palindrome</titlePart>
-            <titlePart>for Suzie</titlePart>
+            <titlePart type='sub'>a palindrome</titlePart>
+            <titlePart type='sub'>for Suzie</titlePart>
 
             <docImprint>bristol &amp; london, august &amp; september 1968 </docImprint>
          </titlePage>
@@ -45,7 +45,6 @@
             <l> to forge our own bespoke chains</l>
             <l> made upon the anvil of circumstance</l>
             <l> with the soft hammer of your willing smile. </l>
-
          </div>
          <pb n="2" facs="2_daythoughts.png"/>
          <div n="2">
@@ -78,7 +77,7 @@
                <l> 'It will if you let it'</l>
             </lg>
             <figure>
-               <graphic n="19680900_00L000.jpg" url="L08.JPG"/>
+               <graphic n="19680900_00L000.jpg" url="media/L08.JPG"/>
                <!--typescript has L0A but no such photo found -->
             </figure>
          </div>
@@ -106,7 +105,7 @@
             <l> we look, and what </l>
             <l> everyone else is whispering about. </l>
             <figure>
-               <graphic n="19680400_00F024.jpg" url="F24.JPG"/>
+               <graphic n="19680400_00F024.jpg" url="media/F24.JPG"/>
             </figure>
             <!--  -->
             <!-- ms has e26 crossed out -->
@@ -132,7 +131,7 @@
             <l> hears with sad blinded eyes</l>
             <l> murmured prayers for mercy.</l>
             <figure>
-               <graphic n="19680300_00E026.jpg" url="E26.JPG"/>
+               <graphic n="19680300_00E026.jpg" url="media/E26.JPG"/>
             </figure>
             <!-- -->
          </div>
@@ -164,7 +163,7 @@
                <l> and lock the door behind you. </l>
             </lg>
             <figure>
-               <graphic n="19680800_00K000.jpg" url="K00.JPG"/>
+               <graphic n="19680800_00K000.jpg" url="media/K00.JPG"/>
             </figure>
             <!---->
          </div>
@@ -174,7 +173,7 @@
             <lg>
                <l>Shadows grow quietly between us</l>
                <l> dark pools from an unseen source:</l>
-               <l> words, like ill—fitting clothes, clinging tighter</l>
+               <l> words, like ill-fitting clothes, clinging tighter</l>
                <l> sodden, as the waters lap our knees</l>
                <l> silently, I on my island, she</l>
                <l> perhaps leaving the din of an upperdeck party</l>
@@ -194,7 +193,7 @@
                <l> walks over the Stygian waters. </l>
             </lg>
             <figure>
-               <graphic n="19680800_00K027.jpg" url="K27.JPG"/>
+               <graphic n="19680800_00K027.jpg" url="media/K27.JPG"/>
             </figure>
             <!-- -->
          </div>
@@ -222,7 +221,7 @@
                <l> the better to see some stars.</l>
             </lg>
             <figure>
-               <graphic n="19680800_00K029.jpg" url="K29.JPG"/>
+               <graphic n="19680800_00K029.jpg" url="media/K29.JPG"/>
             </figure>
             <!-- -->
             <!--K23?-->
@@ -255,7 +254,7 @@
             </lg>
             <!--l2a ?-->
             <figure>
-               <graphic n="19680900_00L0002.jpg" url="L02.JPG"/>
+               <graphic n="19680900_00L0002.jpg" url="media/L02.JPG"/>
             </figure>
             <!-- -->
 
@@ -278,7 +277,7 @@
             <l> like me, a story from your eyes</l>
             <l> to grind his axe upon.</l>
             <figure>
-               <graphic url="F21.JPG" n="19680400_00F021.jpg"/>
+               <graphic url="media/F21.JPG" n="19680400_00F021.jpg"/>
             </figure>
             <!-- 19680400_00F021.jpg-->
          </div>
@@ -300,7 +299,7 @@
                <l> she (alas) cannot touch. </l>
             </lg>
             <figure>
-               <graphic url="K12.JPG" n="19680800_00K012.jpg"/>
+               <graphic url="media/K12.JPG" n="19680800_00K012.jpg"/>
             </figure>
            
             <trailer>100968</trailer>

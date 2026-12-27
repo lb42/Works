@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title>2026</title>
+</titleStmt>
+<publicationStmt>
+<p>Published at <ptr target="https://lb42.github.io/Diary"/></p>
+</publicationStmt>
+<sourceDesc>
+<p>AMOW</p>
+</sourceDesc>
+</fileDesc>
+<revisionDesc>
+<change when="2026-12-21">First draft started</change>
+</revisionDesc>
+</teiHeader>
+<text>
+<body>
+<p>This year I definitively passed the biblically-sanctioned life span of
+three-score years and ten; though it has taken an entire decade for me to
+notice. More on the celebration of my 80th year below. Otherwise, the events of
+this year ticked away much as usual, with expeditions to France in the intervals
+of medical appointments and family gatherings; despite gently declining brain function, I continued to pootle around with
+Victorian dramas, giving rise to <ref
+target="https://foxglove.hypotheses.org/category/tei-xml-praxis/victorian-theatre"
+>occasional blog postings</ref>, and even the occasional academic conference.
+Some highlights are listed below. </p>
+<p>
+<label>January</label>This year everyone except the Kayes gathered in Bristol to
+celebrate the grandchild-then-known-as-Leif's 16th birthday: a much more
+significant one, meriting an enormous candle, and facilitating a nice group
+photo. On the 13th, (three days earlier than last year) I made many jars of
+marmalade. It's hard, but someone has to. Then on the 18th, we went to stay in
+Maryland for the last time, taking numerous photos of the Kayes as a souvenir of
+their many years in that strangely unexpectedly happy location. At the end of
+the month, we went to London again, up West this time and taking Sarah with us, to watch that old Cable Street
+magic unroll one more time in the rather posh surroundings of the Maryland
+Theatre. We stayed nearby in an up-market Travelodge. </p>
+<p><label>February</label> Elizabeth's birthday this year was celebrated in the
+Kayes' new home in Hanham, which was all very heartening. Later, on the 18th, we
+made another excursion to London, this time to see <title>Iolanthe</title>
+performed at Wilton's Music Hall, a venue well worth the visit though I cannot
+say as much for the Whitechapel Holiday Inn where we stayed the night after the
+show. We found a nice Chinese place to eat and saw the actual original Cable
+Street, or at least what it has become. And at the end of the month, we
+caught up with a curious group of male acapella singers, performing under the
+name "Kettle of Fish" in the Alma Tavern, under the baton and creative direction
+of David Yapp, one of Belinda's many nice ex-boyfriends. </p>
+<p><label>March</label>was quiet, according to my diary. In fact it records
+little beyond two expeditions up the Gloucester Road, first to drop off, and then
+to collect my coffee machine at Bristol's finest coffee machine service station.
+And, of course, associated transportation drama. The email trace however shows I
+was also very busy researching Charles Eyre Pascoe, and trying to get the world
+of Victorian Studies interested in my labours. </p>
+<p><label>April</label>Sarah's actual birthday was celebrated by a nice cake at
+our house, and by a raucous gathering a few days later in a pub called the Dark
+Horse, somewhere in Kingswood. There was much singing, some karaoke, and even a
+video I made by merging dozens of photos together Ken Burns stylee. Sarah Burke
+came over from the US and a splendid time was had by all. On the 18th, we
+escaped to La Vergne for a few days. This time we took the flight to Bordeaux,
+stay over night, train to La Souterraine (via Limoges) route, which seems to
+have worked fine. Once arrived, we stayed in La Vergne doing nothing at all for
+nearly a month. </p>
+<p><label>May</label> On the 18th we took the train back to Bristol via La
+Souterraine, Paris, and Londres, which is tiring and long (dep 1020, arr 1900)
+but works, sort of. On the 23rd we went with P&amp;P to Freshford by train again, a pleasantly riparian stroll, followed by Pam's choir performing in a tithe barn.</p>
+<p><label>June</label> Much carefully planned travelling this month. On the 5th we went to Nottingham for Belinda's Klesmer Band gig. Proceeding on the 8th by train from Nottingham to St Pancras, Paris Nord, Paris St Lazare and the stopping train to Vernon, where we trundled our bags into the Hotel Normandy. And then on the 9th, a day of tourism, starting with a taxi to Giverny, where we were admitted by the side entrance into Monet's garden, which was just as beautiful as the brochures promise, and rather more crowded than they will admit, despite the best efforts of whatever agency it is. The roses were out, as were the water lilies; as were the Japanese tourists, dutifully following the little paths around the lakes. We queued for 45 minutes to get inside Manet's house, before giving up on the idea and exitting via the gift shop instead where L accidentally left her phone. But we recovered it in time to catch the bus back to Vernon, in time to recover our bags from the hotel, and get the train back to Paris in time for the 1625 train to Tours. I am down to give the Traditional TEI Formation (Niveau avancé), for the umpteenth time, and it goes as it usually does. This time we are staying at a hotel I don't know called Au Relais St Éloi for four nights, which was pleasant enough, and an interesting walk to CESR
+for four days.
+Instead of proceeding from there to La
+Vergne, as a consequence of an unexpected summons from the BRI for L, we decided
+to rush back to Bristol straightaway, via a cheap flight from TUF to STN, and
+cheap advance train tickets from STN to BRI, made less cheap by necessitating an
+extra night''s accommodation at the (much posher) Best Western on the 14th. And of
+course the flight was enormously delayed so cheap train tickets were useless,
+except as a means of provoking entirely unsatisfacftory advice from assorted
+ticket offices in Stansted,  Liverpool Street, and Paddington.   The remining two weeks of the month, and indeed the firet week of July were largely devoted to medical or paramedical engagements of various kinds.</p>
+<p><label>July</label>Lilette, Panos, and Coco all celebrated birthdys this month: Lilette got a tablet and some headphones. Panos organised a barbie in the front garden. But Coco's was the best: featuring as it did dozens of small girls in fancy frocks, and even a few small boys. Disorganised games were held in the grounds pf a former nissen hut in Kingswood. Finally, at the end of the month, we managed to escape to France again, once more via Bordeaux to Limoges, where we had a nice lunch, before taking the slow train to Gueret; for another overmight agt the Hotel AuClair, so we could finally get back to La Vergne by TAD on the 28th.</p>
+<p><label>August</label> Shop-pop deliovered groceries; Sean and Lisa gardened; but mostly we sat around doing nothing much. The weather was splendid. On the 17th we went on a railway adventure to meet up with the Kayes on their foirst French camping holiday at Dol de Bretagne, a proper hopliday camp for a ouple of days. On the 26th there was the Fete Patrpnale, wigth splendide bands as usual, and this uear the long awaited re-openinf od the Auberge du Tilleul. </p>
+<p><label>September</label>Regretfully, we left La Vergne on the 2nd. Patrice ?
+took us to the airport at Limoges, whence we took a flight to Manchester, and
+from there a train to Nottingham again. aerriving in time to do some boy-sitting
+as promised for a couple days, whghile B&amp;J run off to Daisy's Spanish
+Wedding in Spain. . We had to leave the boys unattended on Monday and scurry
+back to  Bristol for a day's R&amp;R before zooming off again, this time to
+Oxford to celebrate Joels special birthday dinner in summertowm. And on the 29th
+we took Leon for a train ride to Severn Beach, a curious destination. </p>
+<p><label>October</label>On the 10th, a leisurely solo expedition to La Vergne,
+stopping at every opportunity. An afternoon eurostar into Paris, an over might
+stay (Hotel Celtic of which I remember nothing); a sunday morning train to
+Limoges; a sunday afternoon slow train to Gueret, where I overnight this time at
+an Air BNB convenient fopr the station. And so a few days alone in my house,
+writing about Pascoe when not shopping or failing to do the gardening. I did one
+TAD shopping expedition to ELeclerc, and was invited to a TADfolks lunch fpr ?'s
+birthday on the 17th. My phone suddenly decided it could not see any phone
+connexion, and therefore could not handle 4G communication, so I freeloaded off
+Patrice's wifi for a while. On the 25th I got a ride from Lucy? to La Sout, for
+the 1030 train to Vierzon and Tours where I am down to teach, can it be, once
+again, TEI Niveau 1. Three relaxed days with Alexi and Mathieu at various nice
+restaurants and the Hotel des Chateux de la Loire. My intended return train was
+fully booked, so I rebooked on a later one, which  was then cancelled.  My only
+choice, an InOUI train to  Massy which was interestingly delayed... but I didnt
+care since I was going to overnight in Paris anyway, at the Libertel Masgenta.
+Next day, the  1316 eurostar was also delayed by an hour (!) so I did not get
+back in time to greet coco and daphne, boo.  </p>
+<p><label>November</label>Off to Notty by train again: to celebrate Belinda's
+birthday. Stayed in the mercure. 21st, overnight in London before getting the
+1230 Eurostar, since I have tio make a connexion to Caen. In Caen for MrsH's
+conseil scientifique. Pascal drama. Then to Francois D'oc hotel and rather under
+powered conference at which I gave my splendid Pascoe paper. Journey back on 28
+massively disrupted. </p>
+<p><label>December</label>Bringewood gathering celebrates my 80th. on the 18th I ex oucs lunch in the Crown pub. </p>
+</body></text></TEI>
