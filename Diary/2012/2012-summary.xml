@@ -9,27 +9,48 @@
     <p>Unpublished draft</p>
    </publicationStmt>
    <sourceDesc>
-    <p>AMOW</p> 
+    <p>AMOW</p>
    </sourceDesc>
   </fileDesc>
   <revisionDesc>
-   
    <change when="2026-12-28">Hand edited to include foxglove entries</change>
-   
    <change when="2026-08-05">Written by diarize.py</change>
   </revisionDesc>
  </teiHeader>
  <text>
-<body>
- <div><head>Summary</head>
-  <p>Blog entries for this year...</p>
-  <list>
-   <item><ref target="https://foxglove.hypotheses.org/323">Here we go again </ref></item>
-   <item><ref target="https://foxglove.hypotheses.org/345">Encoding documents and collections at Caen </ref></item>
-   <item><ref target="https://foxglove.hypotheses.org/352">CR du CS de la MRSH </ref>; <ref target='https://photos.app.goo.gl/v628WpKoeau4ZXMQ8'>[Google photo album]</ref></item>
-   <item><ref target="https://foxglove.hypotheses.org/347">Un point hors de discussion </ref></item>
-   <item><ref target="https://foxglove.hypotheses.org/397">Digital Palaeography meets Optical Glyph Recognition in Rouen</ref></item>  
-   <item><ref target="https://lb42.github.io/Diary/2012-12-wanderings.html">Wanderings 2012</ref></item>
-   <item><ref target="https://foxglove.hypotheses.org/404">TEI++ : une formation avancee</ref></item>
-   
-</list></div></body></text></TEI>
+  <body>
+   <div>
+    <head>Summary</head>
+    <p>Activities for the year, including links to material originally published on <ref
+      target="https://foxglove.hypotheses.oreg">my Foxglove blog</ref></p>
+    <list>
+     <item><label>January</label><ref target="https://foxglove.hypotheses.org/323">Here we go again
+      </ref></item>
+     <item><label>February</label><ref target="https://foxglove.hypotheses.org/331">The origins of
+       ODD</ref></item>
+     <item><label>April</label><ref target="https://foxglove.hypotheses.org/345">Encoding documents
+       and collections at Caen </ref>;
+      <!--   <event from="20120416" to="20120418"> TEI Council Ann Arbor meeting <ref target='https://flic.kr/s/aHsjzzm7wr'>Photo album on flickr</ref>-->
+      --></item>
+     <item><ref target="https://foxglove.hypotheses.org/352">CR du CS de la MRSH </ref>; <ref
+       target="https://photos.app.goo.gl/v628WpKoeau4ZXMQ8">[Google photo album]</ref></item>
+     <item><label>May</label>
+      <ref target="https://foxglove.hypotheses.org/347">Un point hors de discussion </ref></item>
+     <item><label>July</label>
+      <ref target="https://foxglove.hypotheses.org/368">Resolving the Durand Conundrum: some ODD
+       thoughts </ref></item>
+     <item><label>September</label><ref target="https://foxglove.hypotheses.org/370">Teaching TEI in
+       Bern</ref></item>
+     <item><label>October</label><ref target="https://foxglove.hypotheses.org/397">Digital
+       Palaeography meets Optical Glyph Recognition in Rouen</ref>; <ref
+       target="https://foxglove.hypotheses.org/383">The price of a new laptop, or My love affair
+       with Ubuntu</ref></item>
+     <item><label>November</label><ref target="https://foxglove.hypotheses.org/404">TEI++ : une
+       formation avancée</ref></item>
+     <item><label>December</label><ref target="https://lb42.github.io/Diary/2012-12-wanderings.html"
+       >Wanderings 2012</ref></item>
+    </list>
+   </div>
+  </body>
+ </text>
+</TEI>
