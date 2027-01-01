@@ -3,7 +3,7 @@
  <teiHeader>
   <fileDesc>
    <titleStmt>
-    <title>Blogging</title>
+    <title>Blogging 2012</title>
    </titleStmt>
    <publicationStmt>
     <p>Unpublished draft</p>
@@ -29,9 +29,8 @@
      <item><label>February</label><ref target="https://foxglove.hypotheses.org/331">The origins of
        ODD</ref></item>
      <item><label>April</label><ref target="https://foxglove.hypotheses.org/345">Encoding documents
-       and collections at Caen </ref>;
-      <!--   <event from="20120416" to="20120418"> TEI Council Ann Arbor meeting <ref target='https://flic.kr/s/aHsjzzm7wr'>Photo album on flickr</ref>-->
-      --></item>
+       and collections at Caen </ref>
+      <!--  ; <event from="20120416" to="20120418"> TEI Council Ann Arbor meeting <ref target='https://flic.kr/s/aHsjzzm7wr'>Photo album on flickr</ref>--></item>
      <item><ref target="https://foxglove.hypotheses.org/352">CR du CS de la MRSH </ref>; <ref
        target="https://photos.app.goo.gl/v628WpKoeau4ZXMQ8">[Google photo album]</ref></item>
      <item><label>May</label>
