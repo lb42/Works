@@ -30,10 +30,11 @@
    <p>
     <label> January</label> This year everyone except the Kayes gathered in Bristol to celebrate the
     grandchild-formerly-known-as-Leif's 16th birthday: a significant one, meriting an enormous
-    candle, and facilitating a nice group photo. <ref target='media/20260101_190154.jpg'>  <figure>
+    candle, and facilitating a nice group photo.   <figure>
      <graphic width='400px'  url="media/20260101_190154.jpg"/>
-     <head>A nice group photo</head>
-    </figure></ref>On the 13th, (three days earlier than last year) I made many jars of marmalade. It's
+     <head><ref target='media/20260101_190154.jpg'>A nice group photo</ref></head>
+    </figure>
+    On the 13th, (three days earlier than last year) I made many jars of marmalade. It's
     hard, but someone has to. Then on the 18th, we went to stay in Maryland for the last time,
     taking numerous photos of the Kayes as a souvenir of their many years in that strangely
     unexpectedly happy location. <figure>
@@ -59,7 +60,7 @@
     Bristol's finest coffee machine service station. And, of course, associated transportation
     drama. <figure>
      <graphic width='300px' url="media/20260314_WA0001.jpg"/>
-     <desc>Getting it into the box was quite a challenge</desc>
+     <head>Getting it into the box was quite a challenge</head>
     </figure>The email trace however shows I was also very busy researching <ref
      target="https://lb42.github.io/Pascoe">Charles Eyre Pascoe</ref>, and trying to get the world
     of Victorian Studies interested in my labours. </p>
@@ -67,19 +68,17 @@
     then by a raucous gathering a few days later in a pub called the Dark Horse, in St George. There
     was much singing, some karaoke, and even a video I made by merging dozens of photos together Ken
     Burns stylee. Sarah Burke came over from the US and a splendid time was had by all. <figure>
-     <graphic width="300px" url="media/20260404_WA0004.jpg">
-      <desc>Birthday girls serenade each other</desc>
-     </graphic>
+     <graphic width="300px" url="media/20260404_WA0004.jpg"/>
+      <head>Birthday girls serenade each other</head>
     </figure></p>
    <p>On the 18th, we escaped to La Vergne by plane and train, staying put and doing nothing at all
     for nearly a month. Georgette's house was up for sale. Our front garden rhododendra came into
     bloom, as did some of the glycine. Bright green lizards copulated in the garden. Patrice and
     Valli came to dine. Evelyne took us out to lunch. The compost heap overflowed. Exciting stuff. </p>
    <figure>
-    <graphic width='300px' url="media/20260508_125741.png">
-     <desc>Lunch with Evelyne</desc>
-    </graphic>
-   </figure>
+    <graphic width='300px' url="media/20260508_125741.png"/>
+     <head>Lunch with Evelyne</head>
+</figure>
    <p><label> May</label> On the 18th we took the train back to Bristol via La Souterraine, Paris,
     and Londres, which is tiring and long (dep 1020, arr 1900) but works, usually. On the 23rd we
     went with P&amp;P to Freshford by train again, a pleasantly riparian stroll, followed by Pam's
@@ -93,8 +92,15 @@
     were out, as were the water lilies; as were the Japanese tourists, dutifully following the
     little paths around the lakes. <figure>
      <graphic width="300px" url="media/20260609_111238.jpg"/>
-     <desc>Obligatory nenuphars</desc>
-    </figure>We queued for 45 minutes to get inside Manet's house, before giving up on the idea and
+     <head>Obligatory nénuphar</head>
+    </figure>
+    <figure>
+     <graphic width="300px" url="media/20260609_111746.jpg"/>
+     <head>Inescapable Japanese tourists</head>
+    </figure>
+    
+    
+    We queued for 45 minutes to get inside Manet's house, before giving up on the idea and
     exitting via the gift shop instead where L accidentally left her phone. But we recovered it in
     time to catch the bus back to Vernon, in time to recover our bags from the hotel,   in time to
     get the train back to Paris, and thence in time for the 1625 train to Tours. Prepaid tickets on
@@ -105,16 +111,17 @@
     did not proceed to La Vergne as usual. Instead, as a consequence of an unexpected summons from
     the BRI for L, we had to rush back to Bristol, via a cheap flight from TUF to STN, and cheap
     advance train tickets from STN to BRI, made less cheap by necessitating an extra night's
-    accommodation at the (much posher) Tours Best Western on the 14th. And then of course the flight
-    was enormously delayed so cheap train tickets were useless, except as a means of provoking
-    entirely unsatisfactory advice from assorted ticket offices in Stansted, Liverpool Street, and
-    Paddington. The remaining two weeks of the month, and indeed the first week of July were largely
-    devoted to medical or paramedical engagements of various kinds.</p>
+    accommodation at the only available and much posher hotel in town  on the 14th. <ref target="media/20260613_104507.jpg"><figure><graphic url="media/20260613_104507.jpg" width="300px"/><head>Changing hotels again</head></figure> </ref>On the plus
+    side we had another  excellent dinner. On the minus, naturally the flight was enormously delayed
+    so the cheap train tickets were useless, merely provoking entirely unsatisfactory advice from
+    assorted ticket offices in Stansted, Liverpool Street, and Paddington and further expense. The
+    remaining two weeks of the month, and indeed the first week of July were largely devoted to
+    medical or paramedical engagements of various kinds.</p>
    <p><label> July</label> Lilette, Panos, and Coco all celebrated birthdays this month: Lilette got
     a tablet and some headphones. Panos organised a barbie in the front garden. But Coco's was the
     best: featuring as it did lots of bubbles, dozens of small girls in fancy frocks, and even a few
     small boys. Disorganised games were held in the grounds of a former Nissen hut in Kingswood.
-    <ref target="media/20260718_153032.jpg"><figure><graphic width="400px" url='media/20260718_153032.jpg'/><desc>Bubble machines FTW</desc></figure></ref>
+    <ref target="media/20260718_153032.jpg"><figure><graphic width="400px" url='media/20260718_153032.jpg'/><head>Bubble machines FTW</head></figure></ref>; see <ref target='https://photos.app.goo.gl/8nrSMxep686yo8YC8'>the album</ref> for more cuteness and jollity.
     Finally, at the end of the month, we managed to escape to France again, once more via Bordeaux
     to Limoges, where we had a nice lunch, before taking the slow train to Gueret; for another
     overnight at the Hotel AuClair, so we could finally get back to La Vergne by TAD on the morning
@@ -125,7 +132,7 @@
     Bretagne, a proper holiday camp for a couple of days. On the 26th there was the Fete Patronale,
     with splendid bands as usual, and this year the long awaited re-opening of the Auberge du
     Tilleul. </p>
-   <p><label> September</label> Regretfully, we left La Vergne on the 2nd. Patrice ? took us to the
+   <p><label> September</label> Regretfully, we left La Vergne on the 2nd. Patrice  took us to the
     airport at Limoges, whence we took a flight to Manchester, and from there a train to Nottingham
     again arriving in time to do some boy-sitting as promised for a couple days, so that B&amp;J
     could run off to Daisy's Spanish Wedding in Spain. .We had to leave the boys unattended on
@@ -225,7 +232,7 @@
     and grandchildren arrived within the next 20 minutes, and my 80th birthday bash was duly
     launched. There were cocktails, there was eating, there was music, there were silly games, there
     were speeches, there were invigorating country walks, there was all you might expect really. <figure>
-     <graphic width='600px' url="media/20261205_140729.jpg"/>
+     <graphic width='600px' url="media/20261205_140729.jpg"/><head>The Bringewood from above</head>
     </figure>See further <ref target="https://photos.app.goo.gl/FAFqLbkczUzUpALw8">joint photo
      album.</ref> And then it was all over and everyone drove away again. </p>
    <p> On my actual 80th birthday I had a quiet dinner with L in the Japanese restaurant round the
@@ -236,7 +243,7 @@
     by the increasing tawdriness of Cornmarket, and took a couple of ironic photos as I walked back
     to the station. <figure>
      <graphic width='300px' url="media/20261218_165030.jpg"/>
-     <desc>One of many such shops; photo improved by Claude</desc>
+     <head>One of many such shops; photo improved by Claude</head>
     </figure>. </p>
    <p>On the 23rd we celebrated our wedding anniversary at Pam's: she cooked a cockerel, which was
     nice. And on the 25th, allegedly for the last time ever, we hosted the big family Xmas lunch at
@@ -245,7 +252,7 @@
     goose and a roast duck and roast potatoes and red cabbage and leek sauce were served for the
     normal eaters, and the preferences of Harvey (sausages) and Daphne (chicken) were duly observed. <ref target="media/20261225_000000.png"><figure>
      <graphic width="500px" url="media/20261225_000000.png"/>
-     <desc>The menu and the plan</desc>
+     <head>The menu and the plan</head>
     </figure></ref> There were also of course <ref target='https://photos.app.goo.gl/HJfc7Bbqa3U9vjys7'>many photos.</ref> </p>
   </body>
  </text>
